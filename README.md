@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-us-risk)](https://m8ven.ai/mcp/apumiaaifund/apumia-us-risk?s=readme)
+
 # APUMIA US Portfolio Risk Engine
 
 **Deterministic Zero-Float (28-digit Python Decimal) 99% VaR / CVaR and tail-risk verification engine for US equities and multi-asset portfolios.**
